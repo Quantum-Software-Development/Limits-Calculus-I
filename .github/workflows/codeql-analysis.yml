@@ -35,7 +35,7 @@ jobs:
 
       # Step 3: Initialize CodeQL for scanning
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@v4.39.5
+        uses: github/codeql-action/init@v4.39.7
         with:
           languages: javascript
 
